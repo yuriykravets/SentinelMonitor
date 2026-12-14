@@ -1,0 +1,40 @@
+*.iml
+.kotlin
+.gradle
+**/build/
+xcuserdata
+!src/**/build/
+local.properties
+.idea
+.DS_Store
+captures
+.externalNativeBuild
+.cxx
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+node_modules/
+
+# Interview & AI agent configs
+AGENTS.md
+INTERVIEW.md
+
+# Secrets & Signing
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+
+# Local SQLite databases & dumps
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Memory dumps & logs
+*.hprof
+*.log
